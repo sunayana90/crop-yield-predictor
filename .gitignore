@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Local to your machine)
+venv/
+env/
+.env
+
+# Data Files
+# Large CSVs should stay local to avoid bloat
+data/crop_yield.csv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# VS Code specific
+.vscode/
+
